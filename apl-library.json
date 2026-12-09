@@ -1,20 +1,20 @@
 {
-  "name": "il2cpp_strings_patcher",
-  "package": "il2cpp-strings-patcher",
-  "version": "1.0.0",
-  "title": "مكتبة il2cpp_strings_patcher — مكتبة il2cpp_strings للغة APL للغة APL",
-  "description": "مكتبة il2cpp_strings للغة APL. كلمات عربية للغة APL تلف حزمة il2cpp_strings.",
-  "entry": "il2cpp_strings_patcher_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "il2cpp-strings-patcher"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "il2cpp_strings_patcher"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-il2cpp_strings_patcher"
+ "name": "il2cpp_strings_patcher",
+ "package": "il2cpp-strings-patcher",
+ "version": "1.0.0",
+ "title": "مكتبة il2cpp_strings_patcher للغة APL",
+ "description": "مكتبة il2cpp_strings للغة APL. كلمات عربية للغة APL تلف حزمة il2cpp_strings.",
+ "entry": "il2cpp_strings_patcher_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "il2cpp-strings-patcher"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "il2cpp_strings_patcher"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-il2cpp_strings_patcher"
 }
